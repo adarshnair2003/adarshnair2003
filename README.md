@@ -9,17 +9,14 @@
 
 ---
 
-### 🚀 Featured projects (code on GitHub)
+### 🚀 Featured projects
 
 | Project | What it shows |
 |---|---|
 | **[Quadcopter PID Flight Controller](https://github.com/adarshnair2003/quadcopter-pid-flight-controller)**<br>Final-year project | Replaced a drone's flight controller with an Arduino, soldering and integrating the motor drivers, receiver and sensors. Wrote embedded C++ firmware with 500 Hz PID control. Used root cause analysis to fix a bug that halved the loop speed. Validated in MATLAB (2.3 s rise time, 8.4 % overshoot). |
 | **[Flying Wing Endurance Optimisation](https://github.com/adarshnair2003/flying-wing-optimisation)**<br>Individual coursework | Constrained Python model sizing wingspan, motor and battery, finding a 34.7-hour optimum endurance. Solved with SLSQP and a genetic algorithm (same optimum). Parametric studies show better batteries could more than double endurance. |
-
-### 🛠️ Other projects
-
-- **Gearbox design & FEA validation** (group project): designed the gears, shafts and housing in SolidWorks for a target torque and speed. Cut gear mass by **58 %** and housing mass by **52 %** using ANSYS FEA and a mesh study, while keeping a safety factor of 2.
-- **Indoor hydroponic farm** (group project): built a **£185** prototype from water-jet-cut acrylic and 3D-printed parts. Led the DFMA work, cutting assembly time by **69 %**, and selected the concept using a QFD matrix and cost analysis.
+| **[Gearbox FEA Mass Optimisation](https://github.com/adarshnair2003/gearbox-fea-optimisation)**<br>Group project | Designed the gears, shafts and housing in SolidWorks and refined them with ANSYS FEA and mesh studies: gear mass **−58 %**, housing mass **−52 %**, safety factor 2 kept. |
+| **[Modular Kratky Hydroponic System](https://github.com/adarshnair2003/kratky-hydroponic-system)**<br>Group project | Pump-free, stackable hydroponics unit: a **£185** prototype from water-jet-cut acrylic and 3D-printed parts. DFMA cut assembly time by **69 %**. |
 
 ---
 
